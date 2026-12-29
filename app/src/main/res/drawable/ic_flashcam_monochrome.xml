@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Three beams -->
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M52,18 Q54,16 56,18 L56,32 Q54,34 52,32 Z" />
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M23,30 Q25,28 27,31 L35,41 Q36,44 33,45 Q31,46 29,43 Z" />
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M85,30 Q87,28 89,31 L79,43 Q77,46 75,45 Q72,44 73,41 Z" />
+    <!-- Wide lens and head -->
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M23,42 Q23,39 27,39 L81,39 Q85,39 85,43 L85,55 Q85,58 81,58 L27,58 Q23,58 23,54 Z" />
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M29,44 L79,44 L79,52 L29,52 Z" />
+    <!-- Tapered shoulder -->
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M25,58 L83,58 L70,73 L38,73 Z" />
+    <!-- Neck and body -->
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M39,73 L69,73 L69,79 L39,79 Z" />
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M39,79 L69,79 L69,91 Q69,95 63,95 L45,95 Q39,95 39,91 Z" />
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M52,82 Q54,80 56,82 L56,90 Q54,92 52,90 Z" />
+</vector>

@@ -1,0 +1,17 @@
+FlashCam – torche déclenchée comme une application caméra
+
+Cette application reprend le principe d'intégration Android utilisé par
+Simple Camera (SimpleMobileTools/Simple-Camera) : déclaration des actions
+STILL_IMAGE_CAMERA et STILL_IMAGE_CAMERA_SECURE afin d'être proposée comme
+application caméra par le système.
+
+Dépôt de référence : https://github.com/SimpleMobileTools/Simple-Camera
+Licence du projet de référence : GNU GPL version 3.0.
+
+L'écran, la logique de commande du flash et les ressources graphiques de
+FlashCam ont été écrits pour ce projet. Aucun aperçu caméra, module CameraX,
+code de prise de vue ni code de gestion des médias de Simple Camera n'est inclus.
+
+FlashCam est distribué sous GNU GPL version 3.0. Voir LICENSE.
+
+Les ressources graphiques de lampe torche de cette version (illustration de l’écran et icône adaptative) ont été créées spécifiquement pour FlashCam.
